@@ -75,8 +75,9 @@ The consolidator summarizes existing evidence and does not train models.
 | `live_app/app.py` | Starts the interactive demonstration |
 | `live_app/config.py` | Runtime roots, model paths, smoothing settings, labels, and RAPL domains |
 | `live_app/analyzer.py` | Window construction, inference, and prediction handling |
-| `live_app/model_manager.py` | Locates and loads compatible model artifacts |
-| `live_app/rapl_monitor.py` | Reads live Linux RAPL measurements |
+| `live_app/ensemble.py` | Locates compatible task bundles, loads models, aligns labels, and performs weighted inference |
+| `live_app/collector.py` | Samples Linux RAPL and auxiliary CPU measurements without running inference |
+| `live_app/copy_models.py` | Optionally assembles compatible workload and resolution artifacts in the writable local model directory |
 | `live_app/postprocessing/smoothing.py` | Stabilizes window-level predictions into segments |
 
 Run:
@@ -87,6 +88,8 @@ python live_app/app.py
 ```
 
 Set `VIDEORAPL_APP_ROOT` to keep generated sessions and logs outside the release.
+
+The application is post-session. `analyzer.py` first predicts a workload for each window, conditionally predicts resolution only for `youtube_video` or `vlc_playback`, and then passes the combined states to `postprocessing/smoothing.py`. The first model-bearing search root supplies a task's primary models; see `live_app/README.md` before interpreting ensemble composition.
 
 ## Examples and tests
 
@@ -99,4 +102,3 @@ Set `VIDEORAPL_APP_ROOT` to keep generated sessions and logs outside the release
 python examples/inspect_release.py --release-root ..
 python tests/test_smoothing.py
 ```
-

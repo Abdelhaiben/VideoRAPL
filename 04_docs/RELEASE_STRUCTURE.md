@@ -4,6 +4,8 @@ This is the canonical map of the VideoRAPL v1.0 publication release. It explains
 
 Release status: **1.0.0 — Released 2026-07-19**. The archival DOI is [10.5281/zenodo.21442095](https://doi.org/10.5281/zenodo.21442095), and the public source and documentation repository is [https://github.com/Abdelhaiben/VideoRAPL](https://github.com/Abdelhaiben/VideoRAPL). Any later metadata or content change requires regenerated manifests, archives, and external ZIP checksums.
 
+The default GitHub branch includes a post-release clarification of the prototype hierarchy already implemented in the archived `v1.0.0` code. The tag, Zenodo archives, manifests, scientific results, and checksums remain unchanged.
+
 ## 1. Start here
 
 Use these entry points according to your goal:
@@ -470,7 +472,7 @@ The live application retains its separate `live_app/requirements.txt` for additi
 | `processing` | Private-trace audit plus public combined-table, window, and figure generation | `audit_collected_traces.py`, `combine_collected_traces.py`, `build_combined_tables.py`, `build_window_dataset.py`, `visualize_dataset.py` |
 | `modeling` | Classical, sequence, and short-prefix benchmark suites | `run_baseline_task_suite.py`, `run_deep_learning_suite.py`, `run_live_prefix_suite.py` |
 | `results_pack` | Cross-task consolidation without retraining | `build_consolidated_results.py` |
-| `live_app` | Optional Linux RAPL demonstration application | `app.py`, `config.py`, post-processing modules |
+| `live_app` | Optional post-session Linux RAPL demonstration application | `app.py`, `collector.py`, `analyzer.py`, `ensemble.py`, `copy_models.py`, post-processing modules |
 | `examples` | Safe non-training inspection | `inspect_release.py` |
 | `tests` | Lightweight behavior tests | `test_smoothing.py` |
 
@@ -510,6 +512,14 @@ Collection and live RAPL sampling require Linux and readable `/sys/class/powerca
 Controlled collection also requires locally obtained Xiph/UVG media below `VIDEORAPL_MEDIA_ROOT`. Media are excluded from the release because third-party terms apply. The exact master and encoded-derivative layout is documented in [`../03_code/CONFIGURATION.md`](../03_code/CONFIGURATION.md).
 
 Collection scripts emit private CSV/JSON/log records with acquisition-time identifiers, wall-clock evidence, and local operational paths. They document the original protocol but do not produce publication-ready files. Public conversion must remove private fields, assign stable IDs, normalize paths/labels, privacy-scan all content, and regenerate manifests and checksums.
+
+### 11.6 Prototype inference hierarchy
+
+The live application separates collection from inference. `collector.py` samples measurements without loading or invoking models. After collection ends, `analyzer.py` builds 50-sample windows and predicts one workload/platform label per window. It conditionally invokes `task_youtube_resolution` only for `youtube_video` and `task_vlc_resolution` only for `vlc_playback`; all other workload labels retain no second-stage attribute.
+
+YouTube attribute classes are requested/recorded `1080p`, `1440p`, and `4k`. VLC attribute classes are recorded `720p`, `1080p`, and `4k`. These window-level predictions are combined with the workload label before confidence thresholding, rolling voting, switch-hysteresis logic, short-segment merging, and final segment construction.
+
+The core archive supplies code but no serialized weights. The artifact overlay supplies compatible task artifacts. For each task, `ensemble.py` uses the first model-bearing root among local app models, deep-learning results, baseline results, and compatible five-second live-prefix results; later roots are not automatically merged into the primary model set. `copy_models.py` is an optional helper for intentionally assembling a local bundle, whose generated manifest should be retained for any reported rerun.
 
 ## 12. `04_docs`: scientific interpretation
 
@@ -593,7 +603,7 @@ The configured output is `RESULTS_ROOT/consolidated`. This step summarizes exist
 
 ### 13.8 Run the live demonstration
 
-Install `03_code/live_app/requirements.txt`, configure compatible result/model paths and a writable `VIDEORAPL_APP_ROOT`, then run `03_code/live_app/app.py` on a Linux RAPL-capable system. Sessions, logs, and local models belong outside the release.
+Install `03_code/live_app/requirements.txt`, overlay the artifact archive or configure compatible result/model paths, set a writable `VIDEORAPL_APP_ROOT`, then run `03_code/live_app/app.py` on a Linux RAPL-capable system. Sessions, logs, and local models belong outside the release. The application is post-session and demonstration-only; public v1.0.0 artifacts do not include the six informal prototype sessions or timestamp-level ground truth.
 
 ## 14. Privacy organization
 

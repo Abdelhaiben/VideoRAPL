@@ -4,6 +4,8 @@ VideoRAPL is a dataset and benchmark for inferring video workloads from Intel RA
 
 > **Repository scope:** This GitHub repository is the lightweight source and documentation mirror. It contains the public code, documentation, schemas, release metadata, consolidated reference tables, and selected paper figures. Dataset payloads, canonical split CSVs, complete experiment outputs, model weights, and ZIP archives are distributed through the archival record.
 
+> **Post-release documentation clarification:** The default branch now documents the prototype hierarchy already present in the archived `v1.0.0` code. This clarification does not modify the `v1.0.0` tag, Zenodo archives, scientific results, or checksums.
+
 ## Release identifiers
 
 - DOI: [10.5281/zenodo.21442095](https://doi.org/10.5281/zenodo.21442095)

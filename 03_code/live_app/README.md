@@ -1,6 +1,26 @@
 # Live application
 
-The optional application samples Linux Intel RAPL counters, builds the seven-channel 50-sample representation, loads compatible trained models, smooths window predictions, and displays a demonstration timeline.
+The optional PyQt desktop application is a post-session demonstration of the VideoRAPL inference interface. It samples Linux Intel RAPL counters and auxiliary telemetry during collection, then loads models and performs inference only after the user selects **FINISH & ANALYZE**. It is not a continuously inferring collector.
+
+## Implemented prediction hierarchy
+
+For each overlapping 50-sample window, the application:
+
+1. predicts one first-stage workload/platform label;
+2. checks whether that label has a compatible attribute bundle;
+3. invokes the YouTube-resolution model only for `youtube_video`, or the VLC-resolution model only for `vlc_playback`;
+4. keeps only the workload prediction for every other label;
+5. smooths the combined workload/display state and then builds timeline segments.
+
+| First-stage result | Optional second stage | Released attribute classes |
+| --- | --- | --- |
+| `youtube_video` | `task_youtube_resolution` | `1080p`, `1440p`, `4k` requested/recorded conditions |
+| `vlc_playback` | `task_vlc_resolution` | `720p`, `1080p`, `4k` recorded conditions |
+| Any other workload or `uncertain` | None | Not applicable |
+
+Attribute inference is per window, before post-processing—not once per segment or session. A missing or low-confidence attribute bundle leaves the base workload label unchanged. YouTube classes describe requested/recorded conditions and must not be interpreted as independently verified delivered stream resolution.
+
+The released defaults use a `0.55` confidence threshold, five-window rolling voting with four-window agreement, a 15-second short-segment threshold, and short-segment merging. Switch-hysteresis logic is present, but the released default requires only one confirmation window; rolling voting is therefore the primary multi-window stabilizer.
 
 ## Configure and run
 
@@ -15,6 +35,25 @@ Run that command from `live_app`, or use `python live_app/app.py` from `03_code`
 
 Linux RAPL access and domain availability are required. Runtime model locations, thresholds, voting behavior, segment duration, sampling settings, labels, and RAPL domains are defined in `config.py`. Changing them changes application behavior and must be documented during evaluation.
 
+## Model availability and search order
+
+The core archive contains the application code but no serialized model weights. Extract the artifact archive over the same release root, or provide compatible results through `VIDEORAPL_RESULTS_ROOT`.
+
+For workload, YouTube-resolution, and VLC-resolution tasks, the loader searches in this order:
+
+1. `$VIDEORAPL_APP_ROOT/models/<task>`;
+2. `$VIDEORAPL_RESULTS_ROOT/deep_learning/<task>`;
+3. `$VIDEORAPL_RESULTS_ROOT/baseline/<task>`;
+4. compatible five-second live-prefix task roots.
+
+The first root containing usable model files supplies that task's primary models; later roots are not automatically merged into the active model set. To intentionally assemble compatible artifacts in the writable local model directory, inspect the sources first and run:
+
+```bash
+python live_app/copy_models.py --verbose
+```
+
+Run this from `03_code`. The helper may discover deep-learning, baseline, and live-prefix artifacts, so record the resulting model manifest when reporting an evaluation. The release does not include the private session-level model manifest for the informal prototype observations described in the manuscript.
+
 ## Test smoothing without starting the app
 
 From `03_code`:
@@ -23,5 +62,4 @@ From `03_code`:
 python tests/test_smoothing.py
 ```
 
-The application is demonstration-only. It is not a validated energy meter, production monitoring service, or security control, and its predictions must not be generalized beyond compatible hardware, collection conditions, tasks, and model artifacts.
-
+The application is demonstration-only. It is not a validated energy meter, production monitoring service, calibrated streaming classifier, or security control, and its predictions must not be generalized beyond compatible hardware, collection conditions, tasks, and model artifacts. The six-session narrative in the manuscript is not accompanied by public session records or timestamp-level ground truth.

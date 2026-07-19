@@ -211,7 +211,7 @@ It does not retrain models. Consolidated numbers are only as valid as their sour
 
 ## 8. Run the live application
 
-The live application requires Linux RAPL access, the extra web/GUI dependencies, compatible weights, and a writable runtime root:
+The live application is a post-session PyQt demonstration. It requires Linux RAPL access, the extra GUI dependencies, compatible weights, and a writable runtime root. The core archive contains no weights; use the core-plus-artifact overlay or point `VIDEORAPL_RESULTS_ROOT` at an equivalent results tree:
 
 ```bash
 python -m pip install -r live_app/requirements.txt
@@ -220,7 +220,24 @@ export VIDEORAPL_APP_ROOT=/path/to/videorapl-live-runtime
 python live_app/app.py
 ```
 
-The app creates local `models`, `sessions`, and log files under `VIDEORAPL_APP_ROOT`. Keep them outside the release. The app is a demonstration of the trained interface, not a calibrated energy meter, production classifier, or security control.
+Collection records measurements only. After **FINISH & ANALYZE**, the app builds overlapping 50-sample windows and applies this hierarchy:
+
+```text
+workload prediction
+├── youtube_video -> optional YouTube resolution: 1080p | 1440p | 4k
+├── vlc_playback  -> optional VLC resolution: 720p | 1080p | 4k
+└── every other label -> no attribute stage
+```
+
+Resolution inference is per window and occurs before confidence/voting/hysteresis/short-segment post-processing. Requested/recorded YouTube resolution is not proof of delivered stream resolution.
+
+For each task, the loader searches local app models, deep-learning results, baseline results, and compatible five-second live-prefix results in that order. The first model-bearing root supplies the primary models; the loader does not automatically merge models from every later root. If a deliberately assembled local bundle is required, inspect the available artifacts and run from `03_code`:
+
+```bash
+python live_app/copy_models.py --verbose
+```
+
+Record the generated model manifest for any reported experiment. The app creates local `models`, `sessions`, and log files under `VIDEORAPL_APP_ROOT`; keep them outside the release. It is not a calibrated energy meter, production classifier, validated streaming system, or security control. Public v1.0.0 artifacts do not include the six informal prototype sessions or timestamp-level ground truth.
 
 ## 9. Build publication artifacts after a rerun
 
@@ -234,4 +251,3 @@ A scientific rerun is not automatically a publication-ready release. Before publ
 - regenerate `RESULTS_INDEX.csv`, release manifests, archive manifests, and ZIP checksums;
 - rerun the release validator and archive overlay tests;
 - document software/hardware changes and whether results are directly comparable.
-

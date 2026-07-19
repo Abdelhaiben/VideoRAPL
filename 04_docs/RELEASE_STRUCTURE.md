@@ -201,7 +201,7 @@ The verified release tree is not a scratch directory. Writable commands should u
 | [`../CITATION-artifacts.cff`](../CITATION-artifacts.cff) | Citation notice present in the artifact archive | Artifact |
 | [`../LICENSE-artifacts.txt`](../LICENSE-artifacts.txt) | CC BY 4.0 for results, figures, and model artifacts | Artifact |
 
-Citation metadata identifies Abdelhai Benmoussa, affiliated with Northwestern Polytechnical University, and records DOI [10.5281/zenodo.21442095](https://doi.org/10.5281/zenodo.21442095), release date `2026-07-19`, and repository [https://github.com/Abdelhaiben/VideoRAPL](https://github.com/Abdelhaiben/VideoRAPL). No ORCID is included because none was supplied.
+Citation metadata lists Abdelhai Benmoussa as the sole author of VideoRAPL and records DOI [10.5281/zenodo.21442095](https://doi.org/10.5281/zenodo.21442095), release date `2026-07-19`, and repository [https://github.com/Abdelhaiben/VideoRAPL](https://github.com/Abdelhaiben/VideoRAPL). Northwestern Polytechnical University appears only as his academic affiliation and the institution where the undergraduate research was conducted; it is not the creator, owner, developer, producer, publisher, or maintainer. No ORCID is included because none was supplied.
 
 ## 6. Data flow and provenance
 

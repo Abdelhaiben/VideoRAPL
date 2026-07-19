@@ -31,6 +31,13 @@ Public traces use stable IDs. Exact wall-clock timestamps, timestamp-bearing run
 
 The public release retains relative sample time and anonymous collection-batch grouping, but no exact date or clock time. Batch metadata supports sensitivity checks; it does not convert the canonical benchmark into a temporal or batch-held-out evaluation.
 
+## Authorship and affiliation
+
+**Abdelhai Benmoussa**<br>
+Creator and maintainer of VideoRAPL
+
+VideoRAPL was independently designed, collected, implemented, evaluated, documented, and released by Abdelhai Benmoussa as part of his undergraduate research at Northwestern Polytechnical University. He is the sole creator, dataset author, repository author, and current maintainer of VideoRAPL v1.0. The university is listed only as his academic affiliation and the institution where the undergraduate research was conducted; it is not the creator, owner, developer, producer, publisher, or maintainer of VideoRAPL.
+
 ## Release metadata
 
 VideoRAPL v1.0.0 was released on 2026-07-19. The archival record is [10.5281/zenodo.21442095](https://doi.org/10.5281/zenodo.21442095), and the public source and documentation repository is [https://github.com/Abdelhaiben/VideoRAPL](https://github.com/Abdelhaiben/VideoRAPL).

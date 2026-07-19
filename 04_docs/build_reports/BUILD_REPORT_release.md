@@ -43,4 +43,4 @@
 
 ## Publication metadata
 
-Data, documentation, results, figures, and model artifacts use CC BY 4.0; code uses MIT. `CITATION.cff` identifies Abdelhai Benmoussa, Northwestern Polytechnical University, and records DOI `10.5281/zenodo.21442095`, release date `2026-07-19`, source repository `https://github.com/Abdelhaiben/VideoRAPL`, and archival record `https://zenodo.org/records/21442095`. No ORCID is included because none was supplied.
+Data, documentation, results, figures, and model artifacts use CC BY 4.0; code uses MIT. `CITATION.cff` lists Abdelhai Benmoussa as the sole author of VideoRAPL and records DOI `10.5281/zenodo.21442095`, release date `2026-07-19`, source repository `https://github.com/Abdelhaiben/VideoRAPL`, and archival record `https://zenodo.org/records/21442095`. Northwestern Polytechnical University is recorded only as his academic affiliation and the institution where the undergraduate research was conducted; it is not the creator, owner, developer, producer, publisher, or maintainer. No ORCID is included because none was supplied.

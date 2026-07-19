@@ -1,0 +1,84 @@
+feature_index,feature_name,source_channel,statistic,unit,definition
+0,power_pkg_W__mean,power_pkg_W,mean,W,Arithmetic mean over 50 samples.
+1,power_pkg_W__std,power_pkg_W,std,W,Population standard deviation (ddof=0) over 50 samples.
+2,power_pkg_W__min,power_pkg_W,min,W,Minimum over 50 samples.
+3,power_pkg_W__max,power_pkg_W,max,W,Maximum over 50 samples.
+4,power_pkg_W__median,power_pkg_W,median,W,Median over 50 samples.
+5,power_pkg_W__p10,power_pkg_W,p10,W,10th percentile over 50 samples.
+6,power_pkg_W__p90,power_pkg_W,p90,W,90th percentile over 50 samples.
+7,power_pkg_W__iqr,power_pkg_W,iqr,W,75th percentile minus 25th percentile.
+8,power_pkg_W__slope,power_pkg_W,slope,W/s,Covariance/variance linear slope against relative elapsed seconds.
+9,power_pkg_W__last_minus_first,power_pkg_W,last_minus_first,W,Last sample value minus first sample value.
+10,power_pkg_W__mean_abs_diff,power_pkg_W,mean_abs_diff,W,Mean absolute difference between adjacent samples.
+11,power_core_W__mean,power_core_W,mean,W,Arithmetic mean over 50 samples.
+12,power_core_W__std,power_core_W,std,W,Population standard deviation (ddof=0) over 50 samples.
+13,power_core_W__min,power_core_W,min,W,Minimum over 50 samples.
+14,power_core_W__max,power_core_W,max,W,Maximum over 50 samples.
+15,power_core_W__median,power_core_W,median,W,Median over 50 samples.
+16,power_core_W__p10,power_core_W,p10,W,10th percentile over 50 samples.
+17,power_core_W__p90,power_core_W,p90,W,90th percentile over 50 samples.
+18,power_core_W__iqr,power_core_W,iqr,W,75th percentile minus 25th percentile.
+19,power_core_W__slope,power_core_W,slope,W/s,Covariance/variance linear slope against relative elapsed seconds.
+20,power_core_W__last_minus_first,power_core_W,last_minus_first,W,Last sample value minus first sample value.
+21,power_core_W__mean_abs_diff,power_core_W,mean_abs_diff,W,Mean absolute difference between adjacent samples.
+22,power_uncore_W__mean,power_uncore_W,mean,W,Arithmetic mean over 50 samples.
+23,power_uncore_W__std,power_uncore_W,std,W,Population standard deviation (ddof=0) over 50 samples.
+24,power_uncore_W__min,power_uncore_W,min,W,Minimum over 50 samples.
+25,power_uncore_W__max,power_uncore_W,max,W,Maximum over 50 samples.
+26,power_uncore_W__median,power_uncore_W,median,W,Median over 50 samples.
+27,power_uncore_W__p10,power_uncore_W,p10,W,10th percentile over 50 samples.
+28,power_uncore_W__p90,power_uncore_W,p90,W,90th percentile over 50 samples.
+29,power_uncore_W__iqr,power_uncore_W,iqr,W,75th percentile minus 25th percentile.
+30,power_uncore_W__slope,power_uncore_W,slope,W/s,Covariance/variance linear slope against relative elapsed seconds.
+31,power_uncore_W__last_minus_first,power_uncore_W,last_minus_first,W,Last sample value minus first sample value.
+32,power_uncore_W__mean_abs_diff,power_uncore_W,mean_abs_diff,W,Mean absolute difference between adjacent samples.
+33,power_dram_W__mean,power_dram_W,mean,W,Arithmetic mean over 50 samples.
+34,power_dram_W__std,power_dram_W,std,W,Population standard deviation (ddof=0) over 50 samples.
+35,power_dram_W__min,power_dram_W,min,W,Minimum over 50 samples.
+36,power_dram_W__max,power_dram_W,max,W,Maximum over 50 samples.
+37,power_dram_W__median,power_dram_W,median,W,Median over 50 samples.
+38,power_dram_W__p10,power_dram_W,p10,W,10th percentile over 50 samples.
+39,power_dram_W__p90,power_dram_W,p90,W,90th percentile over 50 samples.
+40,power_dram_W__iqr,power_dram_W,iqr,W,75th percentile minus 25th percentile.
+41,power_dram_W__slope,power_dram_W,slope,W/s,Covariance/variance linear slope against relative elapsed seconds.
+42,power_dram_W__last_minus_first,power_dram_W,last_minus_first,W,Last sample value minus first sample value.
+43,power_dram_W__mean_abs_diff,power_dram_W,mean_abs_diff,W,Mean absolute difference between adjacent samples.
+44,cpu_util_pct__mean,cpu_util_pct,mean,%,Arithmetic mean over 50 samples.
+45,cpu_util_pct__std,cpu_util_pct,std,%,Population standard deviation (ddof=0) over 50 samples.
+46,cpu_util_pct__min,cpu_util_pct,min,%,Minimum over 50 samples.
+47,cpu_util_pct__max,cpu_util_pct,max,%,Maximum over 50 samples.
+48,cpu_util_pct__median,cpu_util_pct,median,%,Median over 50 samples.
+49,cpu_util_pct__p10,cpu_util_pct,p10,%,10th percentile over 50 samples.
+50,cpu_util_pct__p90,cpu_util_pct,p90,%,90th percentile over 50 samples.
+51,cpu_util_pct__iqr,cpu_util_pct,iqr,%,75th percentile minus 25th percentile.
+52,cpu_util_pct__slope,cpu_util_pct,slope,%/s,Covariance/variance linear slope against relative elapsed seconds.
+53,cpu_util_pct__last_minus_first,cpu_util_pct,last_minus_first,%,Last sample value minus first sample value.
+54,cpu_util_pct__mean_abs_diff,cpu_util_pct,mean_abs_diff,%,Mean absolute difference between adjacent samples.
+55,cpu_freq_MHz__mean,cpu_freq_MHz,mean,MHz,Arithmetic mean over 50 samples.
+56,cpu_freq_MHz__std,cpu_freq_MHz,std,MHz,Population standard deviation (ddof=0) over 50 samples.
+57,cpu_freq_MHz__min,cpu_freq_MHz,min,MHz,Minimum over 50 samples.
+58,cpu_freq_MHz__max,cpu_freq_MHz,max,MHz,Maximum over 50 samples.
+59,cpu_freq_MHz__median,cpu_freq_MHz,median,MHz,Median over 50 samples.
+60,cpu_freq_MHz__p10,cpu_freq_MHz,p10,MHz,10th percentile over 50 samples.
+61,cpu_freq_MHz__p90,cpu_freq_MHz,p90,MHz,90th percentile over 50 samples.
+62,cpu_freq_MHz__iqr,cpu_freq_MHz,iqr,MHz,75th percentile minus 25th percentile.
+63,cpu_freq_MHz__slope,cpu_freq_MHz,slope,MHz/s,Covariance/variance linear slope against relative elapsed seconds.
+64,cpu_freq_MHz__last_minus_first,cpu_freq_MHz,last_minus_first,MHz,Last sample value minus first sample value.
+65,cpu_freq_MHz__mean_abs_diff,cpu_freq_MHz,mean_abs_diff,MHz,Mean absolute difference between adjacent samples.
+66,cpu_temp_C__mean,cpu_temp_C,mean,degC,Arithmetic mean over 50 samples.
+67,cpu_temp_C__std,cpu_temp_C,std,degC,Population standard deviation (ddof=0) over 50 samples.
+68,cpu_temp_C__min,cpu_temp_C,min,degC,Minimum over 50 samples.
+69,cpu_temp_C__max,cpu_temp_C,max,degC,Maximum over 50 samples.
+70,cpu_temp_C__median,cpu_temp_C,median,degC,Median over 50 samples.
+71,cpu_temp_C__p10,cpu_temp_C,p10,degC,10th percentile over 50 samples.
+72,cpu_temp_C__p90,cpu_temp_C,p90,degC,90th percentile over 50 samples.
+73,cpu_temp_C__iqr,cpu_temp_C,iqr,degC,75th percentile minus 25th percentile.
+74,cpu_temp_C__slope,cpu_temp_C,slope,degC/s,Covariance/variance linear slope against relative elapsed seconds.
+75,cpu_temp_C__last_minus_first,cpu_temp_C,last_minus_first,degC,Last sample value minus first sample value.
+76,cpu_temp_C__mean_abs_diff,cpu_temp_C,mean_abs_diff,degC,Mean absolute difference between adjacent samples.
+77,mean_core_to_pkg_ratio,power_core_W / power_pkg_W,mean,ratio,Mean of the channel-to-package-power ratio; package magnitudes below 1e-6 use 1e-6 as denominator.
+78,std_core_to_pkg_ratio,power_core_W / power_pkg_W,std,ratio,Std of the channel-to-package-power ratio; package magnitudes below 1e-6 use 1e-6 as denominator.
+79,mean_uncore_to_pkg_ratio,power_uncore_W / power_pkg_W,mean,ratio,Mean of the channel-to-package-power ratio; package magnitudes below 1e-6 use 1e-6 as denominator.
+80,std_uncore_to_pkg_ratio,power_uncore_W / power_pkg_W,std,ratio,Std of the channel-to-package-power ratio; package magnitudes below 1e-6 use 1e-6 as denominator.
+81,mean_dram_to_pkg_ratio,power_dram_W / power_pkg_W,mean,ratio,Mean of the channel-to-package-power ratio; package magnitudes below 1e-6 use 1e-6 as denominator.
+82,std_dram_to_pkg_ratio,power_dram_W / power_pkg_W,std,ratio,Std of the channel-to-package-power ratio; package magnitudes below 1e-6 use 1e-6 as denominator.

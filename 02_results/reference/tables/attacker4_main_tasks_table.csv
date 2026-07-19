@@ -1,0 +1,6 @@
+task_name,1s_test_macro_f1,2s_test_macro_f1,3s_test_macro_f1,5s_test_macro_f1,earliest_prefix_above_twice_random_accuracy,earliest_prefix_90pct_of_full,chosen_model_name
+workload,0.631450,0.666697,0.722436,0.788381,1.000000,3.000000,cnnlstm
+ffmpeg_task_type,0.725286,0.800871,0.848051,0.891101,1.000000,3.000000,cnnlstm
+ffmpeg_decode_codec,0.833052,0.917539,0.957970,0.990089,1.000000,2.000000,1dcnn
+ffmpeg_resolution,0.856800,0.907639,0.936156,0.963596,1.000000,2.000000,1dcnn
+vlc_resolution,0.951156,0.845104,0.853907,0.852268,1.000000,1.000000,cnnlstm

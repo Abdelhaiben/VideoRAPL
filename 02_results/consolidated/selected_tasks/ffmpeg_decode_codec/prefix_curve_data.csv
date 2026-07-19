@@ -1,0 +1,9 @@
+task_name,feature_mode,prefix_seconds,chosen_model_name,test_accuracy,test_macro_f1,weighted_f1,random_chance_baseline,twice_random_threshold,accuracy_exceeds_twice_random,task_group
+ffmpeg_decode_codec,attacker4,1.000000,1dcnn,0.844755,0.833052,0.846020,0.250000,0.500000,True,main
+ffmpeg_decode_codec,attacker4,2.000000,1dcnn,0.925874,0.917539,0.925521,0.250000,0.500000,True,main
+ffmpeg_decode_codec,attacker4,3.000000,1dcnn,0.963636,0.957970,0.963413,0.250000,0.500000,True,main
+ffmpeg_decode_codec,attacker4,5.000000,1dcnn,0.990210,0.990089,0.990213,0.250000,0.500000,True,main
+ffmpeg_decode_codec,full7,1.000000,1dcnn,0.979021,0.977681,0.978985,0.250000,0.500000,True,main
+ffmpeg_decode_codec,full7,2.000000,1dcnn,0.993007,0.992808,0.993011,0.250000,0.500000,True,main
+ffmpeg_decode_codec,full7,3.000000,1dcnn,0.994406,0.993564,0.994420,0.250000,0.500000,True,main
+ffmpeg_decode_codec,full7,5.000000,1dcnn,0.997203,0.996642,0.997209,0.250000,0.500000,True,main

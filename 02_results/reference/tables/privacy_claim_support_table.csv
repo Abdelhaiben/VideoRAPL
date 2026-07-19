@@ -1,0 +1,19 @@
+task_name,feature_mode,number_of_classes,full_window_5s_test_macro_f1,earliest_prefix_above_twice_random_accuracy,earliest_prefix_90pct_of_full,strongest_short_prefix_under_3s,suitable_for_core_privacy_claim,notes
+workload,attacker4,18,0.788381,1.000000,3.000000,0.722436,yes,Accuracy cleared twice-random by 1.0s. Reached 90% of 5s macro F1 by 3.0s. Attacker4 is the cleaner privacy-adversary setting.
+workload,full7,18,0.838413,1.000000,2.000000,0.766759,yes,Accuracy cleared twice-random by 1.0s. Reached 90% of 5s macro F1 by 2.0s. Full7 is the richer monitoring-system setting.
+ffmpeg_task_type,attacker4,3,0.891101,1.000000,3.000000,0.848051,yes,Accuracy cleared twice-random by 1.0s. Reached 90% of 5s macro F1 by 3.0s. Attacker4 is the cleaner privacy-adversary setting.
+ffmpeg_task_type,full7,3,0.887656,1.000000,2.000000,0.854037,yes,Accuracy cleared twice-random by 1.0s. Reached 90% of 5s macro F1 by 2.0s. Full7 is the richer monitoring-system setting.
+ffmpeg_decode_codec,attacker4,4,0.990089,1.000000,2.000000,0.957970,yes,Accuracy cleared twice-random by 1.0s. Reached 90% of 5s macro F1 by 2.0s. Attacker4 is the cleaner privacy-adversary setting.
+ffmpeg_decode_codec,full7,4,0.996642,1.000000,1.000000,0.993564,yes,Accuracy cleared twice-random by 1.0s. Reached 90% of 5s macro F1 by 1.0s. Full7 is the richer monitoring-system setting.
+ffmpeg_resolution,attacker4,3,0.963596,1.000000,2.000000,0.936156,yes,Accuracy cleared twice-random by 1.0s. Reached 90% of 5s macro F1 by 2.0s. Attacker4 is the cleaner privacy-adversary setting.
+ffmpeg_resolution,full7,3,0.992972,1.000000,1.000000,0.987918,yes,Accuracy cleared twice-random by 1.0s. Reached 90% of 5s macro F1 by 1.0s. Full7 is the richer monitoring-system setting.
+vlc_resolution,attacker4,3,0.852268,1.000000,1.000000,0.951156,yes,Accuracy cleared twice-random by 1.0s. Reached 90% of 5s macro F1 by 1.0s. Attacker4 is the cleaner privacy-adversary setting.
+vlc_resolution,full7,3,0.834490,1.000000,1.000000,0.935496,yes,Accuracy cleared twice-random by 1.0s. Reached 90% of 5s macro F1 by 1.0s. Full7 is the richer monitoring-system setting.
+ffmpeg_encode_codec,attacker4,4,0.959010,1.000000,2.000000,0.922805,yes,Accuracy cleared twice-random by 1.0s. Reached 90% of 5s macro F1 by 2.0s. Attacker4 is the cleaner privacy-adversary setting.
+ffmpeg_encode_codec,full7,4,0.910537,1.000000,1.000000,0.961239,yes,Accuracy cleared twice-random by 1.0s. Reached 90% of 5s macro F1 by 1.0s. Full7 is the richer monitoring-system setting.
+ffmpeg_transcode_codec,attacker4,3,0.996809,1.000000,1.000000,0.991959,yes,Accuracy cleared twice-random by 1.0s. Reached 90% of 5s macro F1 by 1.0s. Attacker4 is the cleaner privacy-adversary setting.
+ffmpeg_transcode_codec,full7,3,0.993852,1.000000,1.000000,0.994495,yes,Accuracy cleared twice-random by 1.0s. Reached 90% of 5s macro F1 by 1.0s. Full7 is the richer monitoring-system setting.
+youtube_resolution,attacker4,3,0.772982,1.000000,2.000000,0.726647,no,Accuracy cleared twice-random by 1.0s. Reached 90% of 5s macro F1 by 2.0s. Exploratory task; interpret cautiously in the thesis narrative.
+youtube_resolution,full7,3,0.772520,2.000000,5.000000,0.640988,no,Accuracy cleared twice-random by 2.0s. Reached 90% of 5s macro F1 by 5.0s. Exploratory task; interpret cautiously in the thesis narrative.
+video_vs_baseline,attacker4,2,1.000000,,1.000000,1.000000,no,Accuracy never cleared the twice-random threshold in available prefixes. Reached 90% of 5s macro F1 by 1.0s. Exploratory task; interpret cautiously in the thesis narrative.
+video_vs_baseline,full7,2,1.000000,,1.000000,1.000000,no,Accuracy never cleared the twice-random threshold in available prefixes. Reached 90% of 5s macro F1 by 1.0s. Exploratory task; interpret cautiously in the thesis narrative.

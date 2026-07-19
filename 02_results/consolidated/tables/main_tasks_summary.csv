@@ -1,0 +1,6 @@
+task,baseline_model,baseline_macro_f1,dl_core_model,dl_core_macro_f1,better_stage,full7_best_prefix_s,full7_best_macro_f1,attacker4_best_prefix_s,attacker4_best_macro_f1,attacker4_1s_macro_f1,attacker4_5s_macro_f1,status
+workload,random_forest,0.937106,cnnlstm,0.820293,baseline,5.000000,0.838413,5.000000,0.788381,0.631450,0.788381,warning
+ffmpeg_task_type,xgboost,0.917996,cnnlstm,0.900039,baseline,5.000000,0.887656,5.000000,0.891101,0.725286,0.891101,completed
+ffmpeg_decode_codec,xgboost,0.993530,1dcnn,0.993827,dl_core,5.000000,0.996642,5.000000,0.990089,0.833052,0.990089,completed
+ffmpeg_resolution,xgboost,0.996747,1dcnn,0.986867,baseline,5.000000,0.992972,5.000000,0.963596,0.856800,0.963596,completed
+vlc_resolution,logistic_regression,0.885746,cnnlstm,0.860430,baseline,3.000000,0.935496,1.000000,0.951156,0.951156,0.852268,completed

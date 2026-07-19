@@ -1,0 +1,8 @@
+channel_index,channel_name,unit,full7_included,attacker4_included,description
+0,power_pkg_W,W,true,true,Raw sequence channel in window_sequences.npz key X.
+1,power_core_W,W,true,true,Raw sequence channel in window_sequences.npz key X.
+2,power_uncore_W,W,true,true,Raw sequence channel in window_sequences.npz key X.
+3,power_dram_W,W,true,true,Raw sequence channel in window_sequences.npz key X.
+4,cpu_util_pct,%,true,false,Raw sequence channel in window_sequences.npz key X.
+5,cpu_freq_MHz,MHz,true,false,Raw sequence channel in window_sequences.npz key X.
+6,cpu_temp_C,degC,true,false,Raw sequence channel in window_sequences.npz key X.

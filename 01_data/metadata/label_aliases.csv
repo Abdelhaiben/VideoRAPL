@@ -1,0 +1,9 @@
+alias_type,observed_alias,canonical_label,context,action
+directory,browser,firefox_open,Manual branch folder versus recorded workload,Documentation alias only; trace value is unchanged.
+source_id,browser_open,firefox_open,Manual browser source ID versus workload,Documentation alias only; trace value is unchanged.
+directory,yt,youtube_video,Manual branch folder versus workload,Documentation alias only; trace value is unchanged.
+filename label,youtube_stream,youtube_video,Legacy manual filename label versus workload,Original filename remains internal.
+filename label,VLC,vlc_playback,Legacy manual filename label versus workload,Original filename remains internal.
+FFmpeg decode directory,av1/h264/hevc/vp9,decode_<codec>,Codec-only versus workload-form directory names,Directory naming is internal; workload labels are preserved.
+benchmark task,workload,workload_all,Generated result-table name versus public split filename,Numeric benchmark tables retain their original task name.
+benchmark task,video_vs_baseline,video_vs_baseline_exploratory,Generated result-table name versus public split filename,Public tier is demonstration-only.

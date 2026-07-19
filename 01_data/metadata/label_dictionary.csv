@@ -1,0 +1,71 @@
+label_family,label,description,scope,observed_trace_count,notes
+dataset_branch,ffmpeg,Dataset branch used by the manuscript and public manifests. Value: `ffmpeg`.,trace metadata,472,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+dataset_branch,manual,Dataset branch used by the manuscript and public manifests. Value: `manual`.,trace metadata,117,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+workload,decode_av1,Recorded workload class associated with the trace. Value: `decode_av1`.,trace metadata,52,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+workload,decode_h264,Recorded workload class associated with the trace. Value: `decode_h264`.,trace metadata,52,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+workload,decode_hevc,Recorded workload class associated with the trace. Value: `decode_hevc`.,trace metadata,52,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+workload,decode_vp9,Recorded workload class associated with the trace. Value: `decode_vp9`.,trace metadata,52,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+workload,encode_av1,Recorded workload class associated with the trace. Value: `encode_av1`.,trace metadata,36,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+workload,encode_h264,Recorded workload class associated with the trace. Value: `encode_h264`.,trace metadata,36,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+workload,encode_hevc,Recorded workload class associated with the trace. Value: `encode_hevc`.,trace metadata,36,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+workload,encode_vp9,Recorded workload class associated with the trace. Value: `encode_vp9`.,trace metadata,36,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+workload,firefox_open,Recorded workload class associated with the trace. Value: `firefox_open`.,trace metadata,3,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+workload,idle,Recorded workload class associated with the trace. Value: `idle`.,trace metadata,3,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+workload,tiktok_stream,Recorded workload class associated with the trace. Value: `tiktok_stream`.,trace metadata,10,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+workload,transcode_h264_to_av1,Recorded workload class associated with the trace. Value: `transcode_h264_to_av1`.,trace metadata,40,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+workload,transcode_h264_to_hevc,Recorded workload class associated with the trace. Value: `transcode_h264_to_hevc`.,trace metadata,40,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+workload,transcode_h264_to_vp9,Recorded workload class associated with the trace. Value: `transcode_h264_to_vp9`.,trace metadata,40,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+workload,twitch_stream,Recorded workload class associated with the trace. Value: `twitch_stream`.,trace metadata,14,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+workload,vlc_playback,Recorded workload class associated with the trace. Value: `vlc_playback`.,trace metadata,52,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+workload,vpn_on,Recorded workload class associated with the trace. Value: `vpn_on`.,trace metadata,2,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+workload,youtube_video,Recorded workload class associated with the trace. Value: `youtube_video`.,trace metadata,33,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+app_name,browser,Recorded application or execution context. Value: `browser`.,trace metadata,57,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+app_name,ffmpeg,Recorded application or execution context. Value: `ffmpeg`.,trace metadata,472,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+app_name,firefox,Recorded application or execution context. Value: `firefox`.,trace metadata,3,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+app_name,n/a,Recorded application or execution context. Value: `n/a`.,trace metadata,2,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+app_name,system,Recorded application or execution context. Value: `system`.,trace metadata,3,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+app_name,vlc,Recorded application or execution context. Value: `vlc`.,trace metadata,52,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+task_type,decode,Recorded processing or application task type. Value: `decode`.,trace metadata,208,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+task_type,encode,Recorded processing or application task type. Value: `encode`.,trace metadata,144,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+task_type,idle,Recorded processing or application task type. Value: `idle`.,trace metadata,6,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+task_type,manual,Recorded processing or application task type. Value: `manual`.,trace metadata,4,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+task_type,playback,Recorded processing or application task type. Value: `playback`.,trace metadata,50,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+task_type,streaming,Recorded processing or application task type. Value: `streaming`.,trace metadata,57,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+task_type,transcode,Recorded processing or application task type. Value: `transcode`.,trace metadata,120,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+input_codec,av1,Recorded input codec or explicit applicability state. Value: `av1`.,trace metadata,67,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+input_codec,h264,Recorded input codec or explicit applicability state. Value: `h264`.,trace metadata,184,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+input_codec,hevc,Recorded input codec or explicit applicability state. Value: `hevc`.,trace metadata,62,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+input_codec,master_source,Recorded input codec or explicit applicability state. Value: `master_source`.,trace metadata,144,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+input_codec,not_applicable,Recorded input codec or explicit applicability state. Value: `not_applicable`.,trace metadata,8,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+input_codec,unknown,Recorded input codec or explicit applicability state. Value: `unknown`.,trace metadata,57,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+input_codec,vp9,Recorded input codec or explicit applicability state. Value: `vp9`.,trace metadata,67,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+output_codec,av1,Recorded output codec or explicit applicability state. Value: `av1`.,trace metadata,76,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+output_codec,h264,Recorded output codec or explicit applicability state. Value: `h264`.,trace metadata,36,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+output_codec,hevc,Recorded output codec or explicit applicability state. Value: `hevc`.,trace metadata,76,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+output_codec,not_applicable,Recorded output codec or explicit applicability state. Value: `not_applicable`.,trace metadata,325,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+output_codec,vp9,Recorded output codec or explicit applicability state. Value: `vp9`.,trace metadata,76,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+resolution,1080p,Normalized recorded resolution label. Value: `1080p`.,trace metadata,210,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+resolution,1440p,Normalized recorded resolution label. Value: `1440p`.,trace metadata,11,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+resolution,4k,Normalized recorded resolution label. Value: `4k`.,trace metadata,149,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+resolution,720p,Normalized recorded resolution label. Value: `720p`.,trace metadata,187,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+resolution,not_applicable,Normalized recorded resolution label. Value: `not_applicable`.,trace metadata,8,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+resolution,unknown,Normalized recorded resolution label. Value: `unknown`.,trace metadata,24,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+phase_values,active,Collection phase retained in the public raw trace. Value: `active`.,trace metadata,589,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+phase_values,cooldown,Collection phase retained in the public raw trace. Value: `cooldown`.,trace metadata,588,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+phase_values,warmup,Collection phase retained in the public raw trace. Value: `warmup`.,trace metadata,589,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+status_values,completed,Final recorded collection status. Value: `completed`.,trace metadata,588,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+status_values,interrupted,Final recorded collection status. Value: `interrupted`.,trace metadata,1,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+output_mode,null,Recorded output mode; null is the FFmpeg null-output sink and is not missing data. Value: `null`.,trace metadata,472,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+output_mode,screen,Recorded output mode; null is the FFmpeg null-output sink and is not missing data. Value: `screen`.,trace metadata,117,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+run_limit_mode,fixed_runtime,Whether a controlled run completed normally or used a fixed runtime. Value: `fixed_runtime`.,trace metadata,120,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+run_limit_mode,full_run,Whether a controlled run completed normally or used a fixed runtime. Value: `full_run`.,trace metadata,352,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+run_limit_mode,not_applicable,Whether a controlled run completed normally or used a fixed runtime. Value: `not_applicable`.,trace metadata,117,Canonical public label; see DATA_DICTIONARY.md and TASK_DEFINITIONS.md.
+benchmark_task,workload_all,Target: workload. All window-producing traces with a non-missing workload label.,Bounded,,Evidence tier is authoritative and matches TASK_DEFINITIONS.md.
+benchmark_task,ffmpeg_task_type,Target: task_type. Window-producing FFmpeg traces.,Strong,,Evidence tier is authoritative and matches TASK_DEFINITIONS.md.
+benchmark_task,ffmpeg_decode_codec,Target: input_codec. Window-producing FFmpeg decode traces.,Strong,,Evidence tier is authoritative and matches TASK_DEFINITIONS.md.
+benchmark_task,ffmpeg_encode_codec,Target: output_codec. Window-producing FFmpeg encode traces.,Strong,,Evidence tier is authoritative and matches TASK_DEFINITIONS.md.
+benchmark_task,ffmpeg_transcode_target,Target: output_codec. Window-producing FFmpeg transcode traces.,Strong,,Evidence tier is authoritative and matches TASK_DEFINITIONS.md.
+benchmark_task,ffmpeg_resolution,Target: resolution. Window-producing FFmpeg traces.,Strong,,Evidence tier is authoritative and matches TASK_DEFINITIONS.md.
+benchmark_task,vlc_resolution,Target: resolution. Window-producing VLC playback traces.,Bounded,,Evidence tier is authoritative and matches TASK_DEFINITIONS.md.
+benchmark_task,youtube_resolution,Target: resolution. Window-producing YouTube traces; limited-data analysis.,Exploratory,,Evidence tier is authoritative and matches TASK_DEFINITIONS.md.
+benchmark_task,video_vs_baseline_exploratory,Target: derived binary label. Recognized video-related versus baseline/non-video workloads.,Demonstration-only,,Evidence tier is authoritative and matches TASK_DEFINITIONS.md.

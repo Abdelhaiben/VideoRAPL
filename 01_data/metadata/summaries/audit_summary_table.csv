@@ -1,0 +1,11 @@
+metric,value
+total_audited_files,589.0
+overall_pass_files,589.0
+overall_fail_files,0.0
+zero_issue_files,589.0
+files_with_issues,0.0
+total_issue_count,0.0
+mean_issue_count,0.0
+mean_median_dt_s,0.1000003353140928
+median_median_dt_s,0.1000000000000014
+mean_estimated_sampling_rate_hz,9.999966469692923

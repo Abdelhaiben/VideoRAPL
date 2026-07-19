@@ -1,0 +1,10 @@
+trace_id,release_path,dataset_branch,workload,row_count,active_row_count,duration_s,window_count,reason
+VR_FF_000036,data/traces/ffmpeg/VR_FF_000036.csv,ffmpeg,transcode_h264_to_hevc,233,37,23.59413,0,Fewer than 50 valid active rows after active-phase filtering; trace retained but no 5-second modeling window can be formed.
+VR_FF_000037,data/traces/ffmpeg/VR_FF_000037.csv,ffmpeg,transcode_h264_to_hevc,234,35,23.615028,0,Fewer than 50 valid active rows after active-phase filtering; trace retained but no 5-second modeling window can be formed.
+VR_FF_000038,data/traces/ffmpeg/VR_FF_000038.csv,ffmpeg,transcode_h264_to_hevc,233,36,23.594333,0,Fewer than 50 valid active rows after active-phase filtering; trace retained but no 5-second modeling window can be formed.
+VR_FF_000107,data/traces/ffmpeg/VR_FF_000107.csv,ffmpeg,encode_h264,241,41,24.000422999999998,0,Fewer than 50 valid active rows after active-phase filtering; trace retained but no 5-second modeling window can be formed.
+VR_FF_000108,data/traces/ffmpeg/VR_FF_000108.csv,ffmpeg,encode_h264,241,41,24.000423,0,Fewer than 50 valid active rows after active-phase filtering; trace retained but no 5-second modeling window can be formed.
+VR_FF_000159,data/traces/ffmpeg/VR_FF_000159.csv,ffmpeg,transcode_h264_to_hevc,238,40,24.165932,0,Fewer than 50 valid active rows after active-phase filtering; trace retained but no 5-second modeling window can be formed.
+VR_FF_000160,data/traces/ffmpeg/VR_FF_000160.csv,ffmpeg,transcode_h264_to_hevc,239,42,24.121635,0,Fewer than 50 valid active rows after active-phase filtering; trace retained but no 5-second modeling window can be formed.
+VR_FF_000161,data/traces/ffmpeg/VR_FF_000161.csv,ffmpeg,transcode_h264_to_hevc,240,41,24.133934,0,Fewer than 50 valid active rows after active-phase filtering; trace retained but no 5-second modeling window can be formed.
+VR_FF_000321,data/traces/ffmpeg/VR_FF_000321.csv,ffmpeg,encode_h264,245,49,24.82534,0,Fewer than 50 valid active rows after active-phase filtering; trace retained but no 5-second modeling window can be formed.

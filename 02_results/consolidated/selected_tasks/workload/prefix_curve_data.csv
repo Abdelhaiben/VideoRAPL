@@ -1,0 +1,9 @@
+task_name,feature_mode,prefix_seconds,chosen_model_name,test_accuracy,test_macro_f1,weighted_f1,random_chance_baseline,twice_random_threshold,accuracy_exceeds_twice_random,task_group
+workload,attacker4,1.000000,cnnlstm,0.703959,0.631450,0.709253,0.055556,0.111111,True,main
+workload,attacker4,2.000000,cnnlstm,0.743928,0.666697,0.745994,0.055556,0.111111,True,main
+workload,attacker4,3.000000,cnnlstm,0.835341,0.722436,0.837282,0.055556,0.111111,True,main
+workload,attacker4,5.000000,cnnlstm,0.869382,0.788381,0.871098,0.055556,0.111111,True,main
+workload,full7,1.000000,cnnlstm,0.777778,0.753297,0.776088,0.055556,0.111111,True,main
+workload,full7,2.000000,cnnlstm,0.856187,0.766759,0.859551,0.055556,0.111111,True,main
+workload,full7,3.000000,cnnlstm,0.818321,0.723808,0.822093,0.055556,0.111111,True,main
+workload,full7,5.000000,cnnlstm,0.878562,0.838413,0.880829,0.055556,0.111111,True,main

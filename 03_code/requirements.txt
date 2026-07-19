@@ -1,0 +1,17 @@
+# VideoRAPL analysis / modeling stack
+# Pinned to manuscript Table S2 (supplied analysis environment inventory).
+# Analysis platform: Windows 11 (build 10.0.26200), Python 3.14.0.
+# NOTE: the COLLECTION code (03_code/collection/) ran on Ubuntu 24.04 LTS reading
+# /sys/class/powercap/ and is Linux-only; it has minimal, separate dependencies.
+
+numpy==2.4.4
+pandas==3.0.2
+scikit-learn==1.8.0
+xgboost==3.2.0
+torch==2.11.0            # CPU build (2.11.0+cpu); saved final backend
+matplotlib==3.10.8
+joblib==1.5.3
+
+# TensorFlow was NOT installed / NOT used.
+# The live demo app (03_code/live_app/) has its own extra web dependencies in
+# 03_code/live_app/requirements.txt (kept separate).

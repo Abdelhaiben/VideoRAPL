@@ -1,0 +1,9 @@
+task_name,feature_mode,prefix_seconds,chosen_model_name,test_accuracy,test_macro_f1,weighted_f1,random_chance_baseline,twice_random_threshold,accuracy_exceeds_twice_random,task_group
+vlc_resolution,attacker4,1.000000,cnnlstm,0.953917,0.951156,0.953747,0.333333,0.666667,True,main
+vlc_resolution,attacker4,2.000000,cnnlstm,0.858679,0.845104,0.858602,0.333333,0.666667,True,main
+vlc_resolution,attacker4,3.000000,cnnlstm,0.872504,0.853907,0.874463,0.333333,0.666667,True,main
+vlc_resolution,attacker4,5.000000,cnnlstm,0.855607,0.852268,0.854319,0.333333,0.666667,True,main
+vlc_resolution,full7,1.000000,cnnlstm,0.910906,0.902005,0.910818,0.333333,0.666667,True,main
+vlc_resolution,full7,2.000000,cnnlstm,0.858679,0.855557,0.857706,0.333333,0.666667,True,main
+vlc_resolution,full7,3.000000,cnnlstm,0.944700,0.935496,0.944679,0.333333,0.666667,True,main
+vlc_resolution,full7,5.000000,cnnlstm,0.837174,0.834490,0.834771,0.333333,0.666667,True,main

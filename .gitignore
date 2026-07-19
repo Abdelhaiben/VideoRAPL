@@ -1,0 +1,44 @@
+# Publication payloads distributed through the archival release
+01_data/raw/
+01_data/splits/
+01_data/processed/
+01_data/derived/
+02_results/baseline/
+02_results/deep_learning/
+02_results/live_prefix/
+02_results/figures/
+02_results/figure_data/
+04_docs/build_reports/*
+!04_docs/build_reports/BUILD_REPORT_release.md
+dist/
+_internal_build/
+
+# Model artifacts and large binary products
+*.zip
+*.joblib
+*.pkl
+*.pickle
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Generated runtime state
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+03_code/live_app/models/
+03_code/live_app/sessions/
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+*~

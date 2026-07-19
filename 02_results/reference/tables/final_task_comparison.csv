@@ -1,0 +1,10 @@
+task_name,task_group,baseline_best_model,baseline_best_test_macro_f1,dl_core_best_model,dl_core_best_test_macro_f1,better_stage_between_baseline_and_dl,best_full7_prefix,best_full7_prefix_test_macro_f1,best_attacker4_prefix,best_attacker4_prefix_test_macro_f1,attacker4_5s_test_macro_f1,attacker4_1s_test_macro_f1,full7_5s_test_macro_f1,full7_1s_test_macro_f1,attacker4_vs_full7_gap_at_1s,attacker4_vs_full7_gap_at_5s,status
+workload,main,random_forest,0.937106,cnnlstm,0.820293,baseline,5.000000,0.838413,5.000000,0.788381,0.788381,0.631450,0.838413,0.753297,-0.121846,-0.050032,warning
+ffmpeg_task_type,main,xgboost,0.917996,cnnlstm,0.900039,baseline,5.000000,0.887656,5.000000,0.891101,0.891101,0.725286,0.887656,0.741647,-0.016361,0.003445,completed
+ffmpeg_decode_codec,main,xgboost,0.993530,1dcnn,0.993827,dl_core,5.000000,0.996642,5.000000,0.990089,0.990089,0.833052,0.996642,0.977681,-0.144628,-0.006553,completed
+ffmpeg_resolution,main,xgboost,0.996747,1dcnn,0.986867,baseline,5.000000,0.992972,5.000000,0.963596,0.963596,0.856800,0.992972,0.924473,-0.067673,-0.029375,completed
+vlc_resolution,main,logistic_regression,0.885746,cnnlstm,0.860430,baseline,3.000000,0.935496,1.000000,0.951156,0.852268,0.951156,0.834490,0.902005,0.049151,0.017778,completed
+ffmpeg_encode_codec,secondary,gradient_boosting,0.982346,1dcnn,0.934378,baseline,3.000000,0.961239,5.000000,0.959010,0.959010,0.812759,0.910537,0.875019,-0.062260,0.048472,completed
+ffmpeg_transcode_codec,secondary,logistic_regression,0.995515,cnnlstm,0.996160,dl_core,3.000000,0.994495,5.000000,0.996809,0.996809,0.965118,0.993852,0.981273,-0.016155,0.002957,completed
+youtube_resolution,exploratory,logistic_regression,0.776561,1dcnn,0.762134,baseline,5.000000,0.772520,5.000000,0.772982,0.772982,0.687160,0.772520,0.640988,0.046172,0.000462,warning
+video_vs_baseline,exploratory,,,,,unavailable,1.000000,1.000000,1.000000,1.000000,1.000000,1.000000,1.000000,1.000000,0.000000,0.000000,completed

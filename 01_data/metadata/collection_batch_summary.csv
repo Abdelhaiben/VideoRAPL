@@ -1,0 +1,14 @@
+collection_batch_id,dataset_branch,trace_count,workload_count,source_group_count
+VRB_FF_01,ffmpeg,37,4,2
+VRB_FF_02,ffmpeg,156,8,7
+VRB_FF_03,ffmpeg,62,4,6
+VRB_FF_04,ffmpeg,84,3,8
+VRB_FF_05,ffmpeg,132,11,3
+VRB_FF_06,ffmpeg,1,1,1
+VRB_MAN_01,manual,46,6,6
+VRB_MAN_02,manual,7,2,2
+VRB_MAN_03,manual,13,3,3
+VRB_MAN_04,manual,12,3,3
+VRB_MAN_05,manual,12,1,1
+VRB_MAN_06,manual,16,2,2
+VRB_MAN_07,manual,11,2,2

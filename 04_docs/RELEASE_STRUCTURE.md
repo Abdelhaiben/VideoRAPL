@@ -2,7 +2,7 @@
 
 This is the canonical map of the VideoRAPL v1.0 publication release. It explains what every branch contains, which archive supplies it, how identifiers connect files, which commands are read-only or writable, and where researchers should begin.
 
-Release status: **1.0.0 — Unreleased**. DOI, repository URL, and release date will be added only after a public deposit exists. Any later metadata or content change requires regenerated manifests, archives, and external ZIP checksums.
+Release status: **1.0.0 — Released 2026-07-19**. The archival DOI is [10.5281/zenodo.21442095](https://doi.org/10.5281/zenodo.21442095), and the public source and documentation repository is [https://github.com/Abdelhaiben/VideoRAPL](https://github.com/Abdelhaiben/VideoRAPL). Any later metadata or content change requires regenerated manifests, archives, and external ZIP checksums.
 
 ## 1. Start here
 
@@ -194,14 +194,14 @@ The verified release tree is not a scratch directory. Writable commands should u
 | [`../README.md`](../README.md) | Main entry point, composition, quick start, licensing, and navigation | Core |
 | [`../DATASET_CARD.md`](../DATASET_CARD.md) | Intended use, collection context, evidence scope, risks, and limitations | Core |
 | [`../CITATION.cff`](../CITATION.cff) | Machine-readable citation metadata for the release | Core |
-| [`../CHANGELOG.md`](../CHANGELOG.md) | Version history and unreleased status | Core |
+| [`../CHANGELOG.md`](../CHANGELOG.md) | Version history and release date | Core |
 | [`../LICENSE-data.txt`](../LICENSE-data.txt) | CC BY 4.0 for data and documentation | Core |
 | [`../LICENSE-code.txt`](../LICENSE-code.txt) | MIT license for `03_code` | Core |
 | [`../ARTIFACTS_README.md`](../ARTIFACTS_README.md) | Standalone explanation of the artifact overlay | Artifact |
 | [`../CITATION-artifacts.cff`](../CITATION-artifacts.cff) | Citation notice present in the artifact archive | Artifact |
 | [`../LICENSE-artifacts.txt`](../LICENSE-artifacts.txt) | CC BY 4.0 for results, figures, and model artifacts | Artifact |
 
-Citation metadata identifies Abdelhai Benmoussa, affiliated with Northwestern Polytechnical University. DOI, repository URL, ORCID, and release date are intentionally absent until assigned.
+Citation metadata identifies Abdelhai Benmoussa, affiliated with Northwestern Polytechnical University, and records DOI [10.5281/zenodo.21442095](https://doi.org/10.5281/zenodo.21442095), release date `2026-07-19`, and repository [https://github.com/Abdelhaiben/VideoRAPL](https://github.com/Abdelhaiben/VideoRAPL). No ORCID is included because none was supplied.
 
 ## 6. Data flow and provenance
 
@@ -680,7 +680,7 @@ Each manifest uses POSIX-style release-relative paths.
 
 ## 18. Licensing and reuse boundaries
 
-Data, documentation, results, figures, and model artifacts use CC BY 4.0. Code uses MIT. Cite the release using `CITATION.cff`.
+Data, documentation, results, figures, and model artifacts use CC BY 4.0. Code uses MIT. Cite the release using DOI [10.5281/zenodo.21442095](https://doi.org/10.5281/zenodo.21442095) and `CITATION.cff`.
 
 The VideoRAPL licenses do not grant rights to third-party source videos. Xiph and UVG assets are not redistributed. Users must obtain them independently and verify sequence-specific terms.
 

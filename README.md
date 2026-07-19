@@ -2,7 +2,13 @@
 
 VideoRAPL is a dataset and benchmark for inferring video workloads from Intel RAPL processor-domain power traces. The public release contains 589 privacy-reviewed traces (472 controlled FFmpeg and 117 manual real-world captures), 1,142,410 sample rows, eight canonical trace-level benchmark split sets, one exploratory binary split, and 40,163 model windows. Exact collection timestamps and timestamp-bearing run identifiers are not distributed.
 
-> **Repository scope:** This GitHub repository is the lightweight source and documentation mirror. It contains the public code, documentation, schemas, release metadata, consolidated reference tables, and selected paper figures. Dataset payloads, canonical split CSVs, complete experiment outputs, model weights, and ZIP archives are distributed separately in the archival release. The archive DOI and download links will be added when the public deposit is finalized.
+> **Repository scope:** This GitHub repository is the lightweight source and documentation mirror. It contains the public code, documentation, schemas, release metadata, consolidated reference tables, and selected paper figures. Dataset payloads, canonical split CSVs, complete experiment outputs, model weights, and ZIP archives are distributed through the archival record.
+
+## Release identifiers
+
+- DOI: [10.5281/zenodo.21442095](https://doi.org/10.5281/zenodo.21442095)
+- Archival record: [Zenodo record 21442095](https://zenodo.org/records/21442095)
+- Version and release date: `1.0.0` — `2026-07-19`
 
 ## Downloads
 
@@ -11,7 +17,7 @@ VideoRAPL is a dataset and benchmark for inferring video workloads from Intel RA
 
 The core archive is sufficient for inspection, training, and evaluation. Extract the artifact archive over the core only when the large reproducibility artifacts are needed; the archives have no conflicting member paths.
 
-The ZIP files are intentionally not committed to Git. Until the archival deposit is published, this repository can be used to review the methods, configuration, schemas, code interfaces, and reference results.
+The ZIP files are intentionally not committed to Git. Download and verify them from the [Zenodo archival record](https://doi.org/10.5281/zenodo.21442095); this repository remains the source, documentation, schema, and lightweight reference-results mirror.
 
 For the complete directory map, archive membership, data lineage, identifier relationships, code paths, and researcher workflows, read the canonical [Detailed Release Organization Guide](04_docs/RELEASE_STRUCTURE.md).
 
@@ -66,7 +72,7 @@ Controlled FFmpeg results provide the strongest evidence. Workload and VLC tasks
 
 ## Citation and licenses
 
-Cite the release using `CITATION.cff`. Data, documentation, results, figures, and model artifacts are licensed under CC BY 4.0. Code is licensed under MIT. Third-party source videos are excluded and remain subject to their own terms.
+Cite the release using DOI [10.5281/zenodo.21442095](https://doi.org/10.5281/zenodo.21442095) and `CITATION.cff`. Data, documentation, results, figures, and model artifacts are licensed under CC BY 4.0. Code is licensed under MIT. Third-party source videos are excluded and remain subject to their own terms.
 
 ## Anonymous collection batches
 

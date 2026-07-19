@@ -3,7 +3,10 @@ message: "If you use VideoRAPL, please cite this dataset and benchmark release."
 title: "VideoRAPL: A Dataset and Benchmark for Video Workload Inference from Intel RAPL Power Traces"
 version: 1.0.0
 type: dataset
+doi: "10.5281/zenodo.21442095"
+date-released: 2026-07-19
 repository-code: "https://github.com/Abdelhaiben/VideoRAPL"
+repository-artifact: "https://zenodo.org/records/21442095"
 authors:
   - family-names: Benmoussa
     given-names: Abdelhai

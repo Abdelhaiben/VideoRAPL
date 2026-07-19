@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.0 — Unreleased
+## 1.0.0 — 2026-07-19
 
 - Added 589 privacy-reviewed trace CSVs with stable public IDs.
 - Added eight canonical trace-level split sets and one exploratory binary split.

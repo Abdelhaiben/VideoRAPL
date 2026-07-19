@@ -70,6 +70,13 @@ Before running a writable stage, read `03_code/README.md`, `03_code/CONFIGURATIO
 
 Controlled FFmpeg results provide the strongest evidence. Workload and VLC tasks are bounded to this single machine and protocol. YouTube resolution results are exploratory, and video-versus-baseline results are demonstration-only. RAPL values cover processor domains rather than whole-system or wall-plug energy.
 
+## Author
+
+**Abdelhai Benmoussa**<br>
+Creator and maintainer of VideoRAPL
+
+VideoRAPL was independently designed, collected, implemented, evaluated, documented, and released by Abdelhai Benmoussa as part of his undergraduate research at Northwestern Polytechnical University. He is the sole creator, dataset author, repository author, and current maintainer of VideoRAPL v1.0.
+
 ## Citation and licenses
 
 Cite the release using DOI [10.5281/zenodo.21442095](https://doi.org/10.5281/zenodo.21442095) and `CITATION.cff`. Data, documentation, results, figures, and model artifacts are licensed under CC BY 4.0. Code is licensed under MIT. Third-party source videos are excluded and remain subject to their own terms.

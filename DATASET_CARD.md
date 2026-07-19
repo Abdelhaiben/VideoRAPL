@@ -30,3 +30,7 @@ Public traces use stable IDs. Exact wall-clock timestamps, timestamp-bearing run
 ## Temporal metadata
 
 The public release retains relative sample time and anonymous collection-batch grouping, but no exact date or clock time. Batch metadata supports sensitivity checks; it does not convert the canonical benchmark into a temporal or batch-held-out evaluation.
+
+## Release metadata
+
+VideoRAPL v1.0.0 was released on 2026-07-19. The archival record is [10.5281/zenodo.21442095](https://doi.org/10.5281/zenodo.21442095), and the public source and documentation repository is [https://github.com/Abdelhaiben/VideoRAPL](https://github.com/Abdelhaiben/VideoRAPL).

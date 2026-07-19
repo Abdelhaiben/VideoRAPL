@@ -8,23 +8,23 @@
 | --- | --- | --- |
 | 01_data | 695 | 1625516532 |
 | 02_results | 2799 | 678252033 |
-| 03_code | 41 | 779632 |
-| 04_docs | 17 | 72136 |
-| ARTIFACTS_README.md | 1 | 432 |
+| 03_code | 41 | 779668 |
+| 04_docs | 17 | 72615 |
+| ARTIFACTS_README.md | 1 | 658 |
 | CHANGELOG.md | 1 | 583 |
-| CITATION-artifacts.cff | 1 | 478 |
-| CITATION.cff | 1 | 478 |
-| DATASET_CARD.md | 1 | 2557 |
+| CITATION-artifacts.cff | 1 | 654 |
+| CITATION.cff | 1 | 654 |
+| DATASET_CARD.md | 1 | 2855 |
 | LICENSE-artifacts.txt | 1 | 18657 |
 | LICENSE-code.txt | 1 | 1075 |
 | LICENSE-data.txt | 1 | 18657 |
-| README.md | 1 | 3941 |
+| README.md | 1 | 4504 |
 
 | Distribution | Files | Uncompressed bytes |
 | --- | --- | --- |
-| Core archive members | 771 | 549173961 |
-| Artifact archive members | 2790 | 1755493230 |
-| Complete overlay | 3561 | 2304667191 |
+| Core archive members | 771 | 549175513 |
+| Artifact archive members | 2790 | 1755493632 |
+| Complete overlay | 3561 | 2304669145 |
 
 ## Quality gates
 
@@ -43,4 +43,4 @@
 
 ## Publication metadata
 
-Data, documentation, results, figures, and model artifacts use CC BY 4.0; code uses MIT. `CITATION.cff` identifies Abdelhai Benmoussa, Northwestern Polytechnical University. DOI, repository URL, ORCID, and release date remain intentionally absent until public deposit; adding them requires regenerating manifests and archives.
+Data, documentation, results, figures, and model artifacts use CC BY 4.0; code uses MIT. `CITATION.cff` identifies Abdelhai Benmoussa, Northwestern Polytechnical University, and records DOI `10.5281/zenodo.21442095`, release date `2026-07-19`, source repository `https://github.com/Abdelhaiben/VideoRAPL`, and archival record `https://zenodo.org/records/21442095`. No ORCID is included because none was supplied.

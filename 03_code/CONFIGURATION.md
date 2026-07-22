@@ -64,33 +64,19 @@ Collection and the live RAPL sampler require Linux even though public-data inspe
 
 ## Controlled FFmpeg source media
 
-Source videos are intentionally not redistributed. Obtain them under their own terms and place them below `VIDEORAPL_MEDIA_ROOT`. See `../04_docs/SOURCE_VIDEO_PROVENANCE.md` before downloading or sharing any sequence.
+Source videos are intentionally not redistributed. There are two valid uses:
 
-The collector expects this master layout:
+1. **Protocol replication:** obtain the documented Xiph/UVG assets under their own terms and retain the packaged catalog/layout. Read [`../04_docs/SOURCE_VIDEO_PROVENANCE.md`](../04_docs/SOURCE_VIDEO_PROVENANCE.md).
+2. **A new experiment:** use any legally obtained video that FFmpeg can read. The original assets and filenames are not mandatory. Edit the `SOURCE_VIDEOS` dictionary in `collection/collect_ffmpeg_batch.py`, remove unused entries, and document the changed media/protocol.
 
-```text
-VIDEORAPL_MEDIA_ROOT/
-└── masters/
-    ├── 720/
-    │   ├── xiph__big_buck_bunny_720p24.y4m
-    │   ├── xiph_ducks_take_off_720p50.y4m
-    │   ├── xiph__FourPeople_1280x720_60.y4m
-    │   └── xiph_sintel_trailer_2k_720p24.y4m
-    ├── 1080/
-    │   ├── xiph_ducks_take_off_1080p50.y4m
-    │   ├── xiph_park_joy_1080p50.y4m
-    │   ├── xiph_rush_field_cuts_1080p.y4m
-    │   └── xiph_sintel_trailer_2k_1080p24.y4m
-    └── 4k/
-        ├── uvg_Beauty_3840x2160.yuv
-        ├── uvg_Bosphorus_3840x2160.yuv
-        └── uvg_HoneyBee_3840x2160.yuv
-```
-
-Decode and transcode experiments expect pre-encoded derivatives:
+Both modes use this root structure:
 
 ```text
 VIDEORAPL_MEDIA_ROOT/
+├── masters/
+│   ├── 720/
+│   ├── 1080/
+│   └── 4k/
 └── encoded/
     └── <source_id>/
         ├── <source_id>__h264.mp4
@@ -99,17 +85,11 @@ VIDEORAPL_MEDIA_ROOT/
         └── <source_id>__av1.mkv
 ```
 
-`<source_id>` must match a key in `SOURCE_VIDEOS` inside `collection/collect_ffmpeg_batch.py`. Encode experiments use the master; decode experiments use the matching derivative; transcode experiments use the H.264 derivative as input.
+The resolution folders are organizational; the catalog entry is the code's source of metadata. `<source_id>` must exactly match a `SOURCE_VIDEOS` key. Encode reads the master, decode reads a codec-matched derivative, and transcode reads the H.264 derivative. Only create derivatives for the tasks you will run.
 
-If different media are used, edit only the `SOURCE_VIDEOS` catalog and supply:
+Every catalog entry supplies a stable ID, provenance label, resolution label, master path below `VIDEORAPL_MEDIA_ROOT`, and master format. Headerless YUV also requires width, height, pixel format, and frame rate in `raw_input`. Complete container/Y4M and raw-YUV examples, removal instructions, derivative naming, and per-script behavior are in [`collection/README.md`](collection/README.md).
 
-- a stable local `source_id` key;
-- `source_dataset` and `resolution` metadata;
-- `master_path` relative to `VIDEORAPL_MEDIA_ROOT`;
-- `master_format`;
-- for raw YUV, width, height, pixel format, and frame rate in `raw_input`.
-
-Changing source media, FFmpeg version, codecs, encoder options, hardware, or thermals creates a new experiment and must not be described as an exact reproduction of the packaged measurements.
+Do not put personal names, timestamps, or absolute paths in `source_id`. Changing source media, FFmpeg version, codec options, hardware, sampling, or thermals creates a new experiment and must not be described as an exact reproduction of the packaged measurements.
 
 ## Linux Intel RAPL prerequisites
 
@@ -183,4 +163,3 @@ Runtime behavior is configured in `live_app/config.py`, including confidence thr
 - Do not modify the distributed requirements files.
 - Do not change canonical split CSVs or their SHA-256 references.
 - Do not place source videos, collection timestamps, local paths, live sessions, caches, or new weights into the public code tree.
-

@@ -1880,7 +1880,7 @@ def mean_primary_full_window_gap(comparison_df: pd.DataFrame) -> float | None:
 
 
 def write_suite_report(summary: dict[str, Any], comparison_df: pd.DataFrame, output_path: Path) -> None:
-    """Write the top-level thesis-ready live-prefix report."""
+    """Write the top-level publication-ready live-prefix report."""
     mode_summaries = summary["mode_summaries"]
     logical_tasks = build_task_configs()
     by_mode = {(item["task_folder"], item["feature_mode"]): item for item in mode_summaries}

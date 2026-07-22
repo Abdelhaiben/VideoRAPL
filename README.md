@@ -4,6 +4,8 @@ VideoRAPL is a dataset and benchmark for inferring video workloads from Intel RA
 
 > **Repository scope:** This GitHub repository is the lightweight source and documentation mirror. It contains the public code, documentation, schemas, release metadata, consolidated reference tables, and selected paper figures. Dataset payloads, canonical split CSVs, complete experiment outputs, model weights, and ZIP archives are distributed through the archival record.
 
+> **Post-release documentation clarification:** The default branch now documents the prototype hierarchy already present in the archived `v1.0.0` code. This clarification does not modify the `v1.0.0` tag, Zenodo archives, scientific results, or checksums.
+
 ## Release identifiers
 
 - DOI: [10.5281/zenodo.21442095](https://doi.org/10.5281/zenodo.21442095)
@@ -20,6 +22,22 @@ The core archive is sufficient for inspection, training, and evaluation. Extract
 The ZIP files are intentionally not committed to Git. Download and verify them from the [Zenodo archival record](https://doi.org/10.5281/zenodo.21442095); this repository remains the source, documentation, schema, and lightweight reference-results mirror.
 
 For the complete directory map, archive membership, data lineage, identifier relationships, code paths, and researcher workflows, read the canonical [Detailed Release Organization Guide](04_docs/RELEASE_STRUCTURE.md).
+
+## Where to start
+
+You do not need to read every document. Choose the path that matches your goal:
+
+| Goal | Start here | Then read only if needed |
+| --- | --- | --- |
+| Understand the dataset quickly | [DATASET_CARD.md](DATASET_CARD.md) | [Known limitations](04_docs/KNOWN_LIMITATIONS.md) |
+| Inspect files or run validation | [Code guide](03_code/README.md) | [Reproducibility](04_docs/REPRODUCIBILITY.md) |
+| Collect new traces or use different source videos | [Collection code](03_code/collection/README.md) | [Configuration](03_code/CONFIGURATION.md) and [collection protocol](04_docs/COLLECTION_PROTOCOL.md) |
+| Rebuild preprocessing products | [Processing code](03_code/processing/README.md) | [Preprocessing and splits](04_docs/PREPROCESSING_AND_SPLITS.md) |
+| Retrain benchmark models | [Modeling code](03_code/modeling/README.md) | [Task definitions](04_docs/TASK_DEFINITIONS.md) |
+| Find or interpret a result | [Results guide](04_docs/RESULTS_GUIDE.md) | [Evidence tiers](04_docs/EVIDENCE_TIERS.md) |
+| Understand every directory and archive | [Release structure](04_docs/RELEASE_STRUCTURE.md) | [Naming conventions](04_docs/NAMING_CONVENTIONS.md) |
+
+The remaining files under `04_docs` are scientific reference and maintainer evidence, not a required reading sequence. Build reports remain grouped separately so they do not interrupt ordinary navigation.
 
 ## Dataset at a glance
 

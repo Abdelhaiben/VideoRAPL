@@ -23,7 +23,7 @@
 - Secondary tasks: ffmpeg_encode_codec, ffmpeg_transcode_codec
 - Exploratory tasks: youtube_resolution, video_vs_baseline
 
-## Thesis-Ready Interpretation
+## Publication-Ready Interpretation
 - Controlled FFmpeg attributes are the clearest and most stable signal family in the final pack.
 - VLC resolution remains meaningfully inferable outside the tightly controlled FFmpeg-only setting.
 - Workload is harder because it spans many behaviors, but it still retains non-trivial inferability under short attacker4 prefixes.

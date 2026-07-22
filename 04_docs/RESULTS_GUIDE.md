@@ -1,6 +1,6 @@
 # Results Guide
 
-`02_results/reference` in the core archive contains compact benchmark tables and selected manuscript figures. The companion artifact archive adds complete baseline, deep-learning, live-prefix, final, and figure trees plus model weights. `02_results/RESULTS_INDEX.csv` indexes every artifact by branch, inferred task, type, evidence tier, weight status, and size.
+`02_results/reference` in the core archive contains compact benchmark tables and selected manuscript figures. The companion artifact archive adds the complete `baseline`, `deep_learning`, `live_prefix`, `consolidated`, `figures`, and `figure_data` trees plus model weights. `02_results/RESULTS_INDEX.csv` indexes every artifact by branch, inferred task, type, evidence tier, weight status, and size.
 
 Operational logs and redundant plain-text classification reports are excluded. Their reusable metrics remain in structured CSV/JSON outputs. Local path fields and legacy trace identifiers in retained text artifacts are rewritten to release-relative paths and public trace IDs. Model binaries are scanned for printable personal-path markers before release.
 

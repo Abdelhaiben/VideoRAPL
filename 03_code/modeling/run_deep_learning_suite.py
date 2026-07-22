@@ -7,7 +7,7 @@ This script is the deep-learning stage that follows the baseline ML suite. It:
 2. defines the official thesis classification tasks,
 3. reuses baseline file-level splits when available (otherwise creates safe new ones),
 4. trains required sequence models on raw windows only,
-5. evaluates them with thesis-ready metrics/figures/reports, and
+5. evaluates them with publication-ready metrics/figures/reports, and
 6. saves every artifact under a dedicated DL output root.
 
 Notes

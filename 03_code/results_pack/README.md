@@ -1,15 +1,12 @@
 # Results packaging code
 
-`build_consolidated_results.py` reads structured baseline, deep-learning, and live-prefix outputs and produces cross-task tables, figures, and reports. It does not retrain models.
+## `build_consolidated_results.py`
 
-Use a separate writable results tree containing the three completed input branches:
+**Purpose:** read completed structured benchmark outputs and build cross-task tables, figures, and reports. It summarizes existing evidence and does not train or evaluate models.
 
-```bash
-export VIDEORAPL_RESULTS_ROOT=/path/to/videorapl-work/02_results
-python build_consolidated_results.py
-```
+**Platform:** Windows or Linux with the pinned main environment.
 
-Inputs:
+**Inputs:**
 
 ```text
 $VIDEORAPL_RESULTS_ROOT/baseline/
@@ -17,11 +14,17 @@ $VIDEORAPL_RESULTS_ROOT/deep_learning/
 $VIDEORAPL_RESULTS_ROOT/live_prefix/
 ```
 
-Output:
+**Outputs:** `$VIDEORAPL_RESULTS_ROOT/consolidated`, including task summaries, comparison tables, figures, and reports.
 
-```text
-$VIDEORAPL_RESULTS_ROOT/consolidated/
+**Path configuration:** set `VIDEORAPL_RESULTS_ROOT` to a separate writable results tree before Python starts.
+
+```bash
+export VIDEORAPL_RESULTS_ROOT=/path/to/videorapl-work/02_results
+python results_pack/build_consolidated_results.py
 ```
 
-Only consolidate results whose task IDs, evidence tiers, and trace-level assignments have been verified. A publication builder must subsequently route publication figures, remove operational logs and repeated split files, rebuild `RESULTS_INDEX.csv`, run privacy checks, and regenerate checksums.
+**Safe changes for a new experiment:** use another results root; extend `TASK_METADATA` or task ordering only when the upstream task and evidence tier are also documented; customize presentation only if quoted numbers and figure provenance are rechecked.
 
+**Keep fixed for paper comparison:** canonical task IDs, evidence tiers, metric definitions, validation-selected model policy, split references, and source result tables.
+
+**Limitations:** consolidation cannot repair invalid splits, missing provenance, incompatible task definitions, or unsupported claims. Only consolidate results after verifying their canonical trace assignments. Publication packaging is a separate maintainer operation that removes operational logs and duplicate splits, rekeys private paths/IDs, rebuilds `RESULTS_INDEX.csv`, performs privacy checks, and regenerates checksums.

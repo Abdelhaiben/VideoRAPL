@@ -23,6 +23,22 @@ The ZIP files are intentionally not committed to Git. Download and verify them f
 
 For the complete directory map, archive membership, data lineage, identifier relationships, code paths, and researcher workflows, read the canonical [Detailed Release Organization Guide](04_docs/RELEASE_STRUCTURE.md).
 
+## Where to start
+
+You do not need to read every document. Choose the path that matches your goal:
+
+| Goal | Start here | Then read only if needed |
+| --- | --- | --- |
+| Understand the dataset quickly | [DATASET_CARD.md](DATASET_CARD.md) | [Known limitations](04_docs/KNOWN_LIMITATIONS.md) |
+| Inspect files or run validation | [Code guide](03_code/README.md) | [Reproducibility](04_docs/REPRODUCIBILITY.md) |
+| Collect new traces or use different source videos | [Collection code](03_code/collection/README.md) | [Configuration](03_code/CONFIGURATION.md) and [collection protocol](04_docs/COLLECTION_PROTOCOL.md) |
+| Rebuild preprocessing products | [Processing code](03_code/processing/README.md) | [Preprocessing and splits](04_docs/PREPROCESSING_AND_SPLITS.md) |
+| Retrain benchmark models | [Modeling code](03_code/modeling/README.md) | [Task definitions](04_docs/TASK_DEFINITIONS.md) |
+| Find or interpret a result | [Results guide](04_docs/RESULTS_GUIDE.md) | [Evidence tiers](04_docs/EVIDENCE_TIERS.md) |
+| Understand every directory and archive | [Release structure](04_docs/RELEASE_STRUCTURE.md) | [Naming conventions](04_docs/NAMING_CONVENTIONS.md) |
+
+The remaining files under `04_docs` are scientific reference and maintainer evidence, not a required reading sequence. Build reports remain grouped separately so they do not interrupt ordinary navigation.
+
 ## Dataset at a glance
 
 | Item | Value |

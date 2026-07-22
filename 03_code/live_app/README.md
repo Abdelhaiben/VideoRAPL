@@ -54,6 +54,68 @@ python live_app/copy_models.py --verbose
 
 Run this from `03_code`. The helper may discover deep-learning, baseline, and live-prefix artifacts, so record the resulting model manifest when reporting an evaluation. The release does not include the private session-level model manifest for the informal prototype observations described in the manuscript.
 
+## Script and module cards
+
+### `app.py`
+
+**Purpose:** start the PyQt desktop interface, collect one RAPL session, launch post-session analysis, and display/export the resulting timeline.
+
+**Platform:** Linux desktop with readable Intel RAPL powercap domains and the live-app dependencies.
+
+**Reads:** Linux RAPL domains and compatible model bundles discovered through `VIDEORAPL_APP_ROOT`/`VIDEORAPL_RESULTS_ROOT`.
+
+**Writes:** runtime models, sessions, CSV/JSON summaries, and logs below the writable `VIDEORAPL_APP_ROOT`.
+
+**Path configuration:** set `VIDEORAPL_RESULTS_ROOT` to compatible artifacts and `VIDEORAPL_APP_ROOT` to a separate writable runtime directory.
+
+```bash
+export VIDEORAPL_RESULTS_ROOT=/path/to/results-containing-compatible-weights
+export VIDEORAPL_APP_ROOT=/path/to/videorapl-live-runtime
+python live_app/app.py
+```
+
+**Safe changes for a new demonstration:** writable paths and explicitly documented thresholds/settings in `config.py`.
+
+**Keep fixed when comparing behavior:** sampling interval, feature channels/order, window and stride, label mappings, confidence/voting/segment settings, model bundle, and RAPL domain mapping.
+
+**Limitations:** Linux and readable Intel RAPL interfaces are required. Inference begins only after collection ends; this is not validated continuous monitoring.
+
+### `copy_models.py`
+
+**Purpose:** optionally assemble compatible workload, YouTube-resolution, and VLC-resolution artifacts into `$VIDEORAPL_APP_ROOT/models`.
+
+**Platform:** Windows or Linux with access to the released result artifacts; copied models are intended for the Linux application.
+
+**Reads:** deep-learning, baseline, and compatible five-second live-prefix branches below `VIDEORAPL_RESULTS_ROOT`.
+
+**Writes:** copied model/metadata files plus generated model and weight manifests in the writable local model directory.
+
+**Path configuration:** set `VIDEORAPL_RESULTS_ROOT` to the source results tree and `VIDEORAPL_APP_ROOT` to the writable destination runtime.
+
+```bash
+python live_app/copy_models.py --verbose
+```
+
+**Safe changes:** use `--no-overwrite` to preserve existing local files and select different writable roots through the environment variables.
+
+**Keep fixed when comparing behavior:** source priority, copied model bundle, task label maps, preprocessing metadata, and generated model manifest.
+
+**Limitations:** duplicate filenames are resolved by source priority, and the helper can discover more model families than a particular manuscript narrative names. Review the source and generated manifest before interpreting the ensemble. Never execute model files from an untrusted source.
+
+### Imported support modules
+
+| Module | Role | Run directly? |
+| --- | --- | --- |
+| `config.py` | Environment-backed paths, labels, channels, RAPL domains, thresholds, and smoothing settings | No |
+| `collector.py` | Low-overhead RAPL/CPU sampling without inference | No |
+| `analyzer.py` | Power derivation, overlapping windows, hierarchical inference, smoothing, and segment construction | No |
+| `ensemble.py` | Model discovery/loading, feature preparation, label alignment, weighted probabilities, and conditional resolution prediction | No |
+| `postprocessing/smoothing.py` | Confidence threshold, rolling vote, hysteresis, short-segment merge, and segment building | No |
+| `visualizer.py` | Post-session plots and timeline rendering helpers | No |
+| `utils.py` | Counter reset/wrap handling, power conversion, and formatting helpers | No |
+
+Do not edit support-module paths to point at personal directories. Use the documented environment variables. Any change to channels, labels, or model preprocessing can make released weights incompatible.
+
 ## Test smoothing without starting the app
 
 From `03_code`:

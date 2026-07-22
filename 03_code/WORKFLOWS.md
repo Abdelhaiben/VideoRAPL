@@ -1,6 +1,6 @@
 # VideoRAPL code workflows
 
-Commands below assume the current directory is `03_code`. Read [CONFIGURATION.md](CONFIGURATION.md) first. Commands marked writable should use separate data, results, or app roots.
+Commands below assume the current directory is `03_code`. Read [CONFIGURATION.md](CONFIGURATION.md) first. Commands marked writable should use separate data, results, or app roots. For the settings and limitations of one command, follow its card from [SCRIPT_REFERENCE.md](SCRIPT_REFERENCE.md).
 
 ## 1. Inspect the release without training
 
@@ -111,6 +111,13 @@ These historical audit/combine scripts do not perform the complete publication t
 ## 4. Collect controlled FFmpeg traces
 
 Platform requirements: Linux, readable Intel RAPL powercap domains, FFmpeg in `PATH`, the main Python environment, sufficient disk space, and locally obtained source media arranged as described in [CONFIGURATION.md](CONFIGURATION.md).
+
+Choose one media mode before running:
+
+- For replication of the original protocol, retain the packaged Xiph/UVG `SOURCE_VIDEOS` catalog and documented files.
+- For a new experiment, use any legally obtained video, replace/add/remove `SOURCE_VIDEOS` entries, and create only the derivatives required by the selected decode/transcode tasks. The original source clips are not required.
+
+The complete catalog fields, Y4M/container and raw-YUV examples, master/derivative layout, and filename rules are in [`collection/README.md`](collection/README.md). Different media are scientifically valid for a new experiment but are not an exact reproduction of the published measurements.
 
 Use a private work root:
 

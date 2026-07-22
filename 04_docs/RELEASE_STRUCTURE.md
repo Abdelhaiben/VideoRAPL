@@ -476,6 +476,8 @@ The live application retains its separate `live_app/requirements.txt` for additi
 | `examples` | Safe non-training inspection | `inspect_release.py` |
 | `tests` | Lightweight behavior tests | `test_smoothing.py` |
 
+Begin with [`../03_code/README.md`](../03_code/README.md). It routes users by goal and contains the top-level/example/test usage cards. Each major branch README provides one complete card per runnable script; `CONFIGURATION.md` centralizes paths and editable settings, `WORKFLOWS.md` contains multi-stage procedures, and `SCRIPT_REFERENCE.md` is only the concise index. This avoids a separate manual for every Python file while keeping every entry point independently discoverable.
+
 ### 11.3 Portable paths
 
 No personal absolute paths are stored in public Python. Four environment variables control runtime locations:
@@ -509,7 +511,7 @@ python 03_code/run_pipeline.py --stage all --dry-run
 
 Collection and live RAPL sampling require Linux and readable `/sys/class/powercap/...` interfaces. These kernel paths are hardware interfaces, not data directories, and are intentionally preserved.
 
-Controlled collection also requires locally obtained Xiph/UVG media below `VIDEORAPL_MEDIA_ROOT`. Media are excluded from the release because third-party terms apply. The exact master and encoded-derivative layout is documented in [`../03_code/CONFIGURATION.md`](../03_code/CONFIGURATION.md).
+Exact protocol replication requires locally obtained Xiph/UVG media below `VIDEORAPL_MEDIA_ROOT`; media are excluded because third-party terms apply. A new experiment may instead use any legally obtained FFmpeg-readable video by updating the released `SOURCE_VIDEOS` catalog and following the same master/derivative interface. The original clips are not mandatory for a new experiment, but changed media must not be described as an exact reproduction. Catalog examples, removal rules, and the master/encoded layout are documented in [`../03_code/collection/README.md`](../03_code/collection/README.md) and [`../03_code/CONFIGURATION.md`](../03_code/CONFIGURATION.md).
 
 Collection scripts emit private CSV/JSON/log records with acquisition-time identifiers, wall-clock evidence, and local operational paths. They document the original protocol but do not produce publication-ready files. Public conversion must remove private fields, assign stable IDs, normalize paths/labels, privacy-scan all content, and regenerate manifests and checksums.
 

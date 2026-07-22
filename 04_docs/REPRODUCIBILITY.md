@@ -6,6 +6,8 @@ Validate an extracted core archive with `python 03_code/validate_release.py --re
 
 Detailed code instructions are in `03_code/README.md`, `03_code/CONFIGURATION.md`, `03_code/WORKFLOWS.md`, and `03_code/SCRIPT_REFERENCE.md`. They specify the non-distributed source-media layout, Linux RAPL prerequisites, writable work-root setup, private/public schema boundary, stage inputs and outputs, and settings that must remain fixed for benchmark comparison.
 
+The original Xiph/UVG sources are needed only when attempting to replicate the documented media protocol. New collections may use other legally obtained FFmpeg-readable videos after updating `SOURCE_VIDEOS`; those measurements constitute a new experiment and must report the changed media and environment. The collection branch README provides the exact catalog fields and derivative naming rules.
+
 Full model retraining is computationally expensive and can vary with library/platform nondeterminism. The release therefore provides canonical trace assignments, pretrained artifacts, structured metrics, and hashes in addition to runnable scripts.
 
 ## Public command names

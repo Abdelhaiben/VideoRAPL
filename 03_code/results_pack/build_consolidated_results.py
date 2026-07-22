@@ -1949,18 +1949,6 @@ def build_limitations_markdown() -> str:
     return "\n".join(lines) + "\n"
 
 
-def build_next_steps_markdown() -> str:
-    lines = [
-        "# Next Steps After Results",
-        "",
-        "- Use this frozen results pack as the primary source for thesis writing, tables, and final figure selection.",
-        "- If desired after the thesis core is frozen, build a lightweight monitoring or demonstration app that reuses the chosen attacker4/full7 results instead of retraining models.",
-        "- Treat channel ablation, robustness testing, domain transfer checks, and additional privacy stress tests as future work rather than core thesis requirements.",
-        "- Keep the final narrative focused on what is already demonstrated: controlled FFmpeg attributes are strongly inferable, VLC resolution is meaningful, and short-prefix attacker4 results support the privacy discussion.",
-    ]
-    return "\n".join(lines) + "\n"
-
-
 def create_reports(
     final_task_comparison: pd.DataFrame,
     privacy_claim_df: pd.DataFrame,
@@ -1982,13 +1970,6 @@ def create_reports(
         OUTPUT_DIRS["reports"] / "limitations_and_scope.md",
         logger,
     )
-    save_text(
-        build_next_steps_markdown(),
-        OUTPUT_DIRS["reports"] / "next_steps_after_results.md",
-        logger,
-    )
-
-
 def console_summary(final_task_comparison: pd.DataFrame) -> str:
     attacker4_1s_task, attacker4_1s_value = top_task_for_metric(
         final_task_comparison,

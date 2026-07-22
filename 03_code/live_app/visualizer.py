@@ -25,7 +25,7 @@ THRESHOLD_COLOR = "#F97316"
 
 
 class Visualizer:
-    """Create thesis-ready matplotlib figures for application embedding."""
+    """Create publication-ready matplotlib figures for application embedding."""
 
     def create_power_graph(self, raw_df: pd.DataFrame, segments: list[dict]) -> Figure:
         """Create the main power graph with timeline overlays."""

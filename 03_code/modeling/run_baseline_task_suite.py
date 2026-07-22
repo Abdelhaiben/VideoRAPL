@@ -1233,7 +1233,7 @@ def save_confusion_matrix_figure(
     title: str,
     output_path: Path,
 ) -> None:
-    """Render and save a thesis-ready confusion matrix figure."""
+    """Render and save a publication-ready confusion matrix figure."""
     n_labels = max(1, len(class_labels))
     fig_size = max(7.0, min(16.0, 0.85 * n_labels))
     fig, ax = plt.subplots(figsize=(fig_size, fig_size))

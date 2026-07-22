@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the final thesis-ready results pack from existing experiment outputs."""
+"""Build the consolidated publication-ready results pack from existing experiment outputs."""
 
 from __future__ import annotations
 
@@ -1278,7 +1278,7 @@ def build_privacy_claim_support_table(master_df: pd.DataFrame) -> pd.DataFrame:
             else:
                 note_parts.append(f"Reached 90% of 5s macro F1 by {fmt_prefix(earliest_90)}.")
             if task_group(task_id) == "exploratory":
-                note_parts.append("Exploratory task; interpret cautiously in the thesis narrative.")
+                note_parts.append("Exploratory task; interpret cautiously in the publication interpretation.")
             elif feature_mode == "attacker4":
                 note_parts.append("Attacker4 is the cleaner privacy-adversary setting.")
             else:
@@ -1772,7 +1772,7 @@ def build_task_interpretation(
         narrative.append("- Baseline-vs-DL comparison was not fully available for this task.")
 
     if task_id in {"ffmpeg_task_type", "ffmpeg_decode_codec", "ffmpeg_resolution"}:
-        narrative.append("- This is a tightly controlled FFmpeg attribute task, so strong inferability is especially relevant to the thesis privacy discussion.")
+        narrative.append("- This is a tightly controlled FFmpeg attribute task, so strong inferability is especially relevant to the privacy interpretation.")
     elif task_id == "vlc_resolution":
         narrative.append("- This task reflects a more realistic playback setting and remains informative beyond the tightly controlled FFmpeg-only scenarios.")
     elif task_id == "workload":
@@ -1888,7 +1888,7 @@ def build_final_results_summary_markdown(
             f"- Secondary tasks: {', '.join(SECONDARY_TASKS)}",
             f"- Exploratory tasks: {', '.join(EXPLORATORY_TASKS)}",
             "",
-            "## Thesis-Ready Interpretation",
+            "## Publication-Ready Interpretation",
             "- Controlled FFmpeg attributes are the clearest and most stable signal family in the final pack.",
             "- VLC resolution remains meaningfully inferable outside the tightly controlled FFmpeg-only setting.",
             "- Workload is harder because it spans many behaviors, but it still retains non-trivial inferability under short attacker4 prefixes.",
@@ -2011,7 +2011,7 @@ def main() -> None:
     logger = configure_logging()
     apply_plot_style()
 
-    logger.info("Starting final thesis results pack build.")
+    logger.info("Starting consolidated results pack build.")
     logger.info("BASELINE_ROOT=%s", BASELINE_ROOT)
     logger.info("DL_CORE_ROOT=%s", DL_CORE_ROOT)
     logger.info("LIVE_PREFIX_ROOT=%s", LIVE_PREFIX_ROOT)
@@ -2099,7 +2099,7 @@ def main() -> None:
         logger=logger,
     )
 
-    logger.info("Final thesis results pack completed successfully.")
+    logger.info("Consolidated results pack completed successfully.")
     print(console_summary(final_task_comparison))
 
 
